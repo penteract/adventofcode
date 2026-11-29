@@ -14,3 +14,7 @@ Day 10
 Getting up too early - not being ready at the very start
 Waiting for a tuple to equal a list
 Letting my computer run out of RAM and need to restart
+
+Day 12
+Not investigating the input
+Trying to solve an NP hard problem
