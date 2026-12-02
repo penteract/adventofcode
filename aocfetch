@@ -8,7 +8,7 @@
 
 
 Y=$2
-if [ -z $Y ] ; then Y=2025 ; fi
+if [ -z $Y ] ; then Y=2026 ; fi
 
 D=$1
 if [ -z $D ]
@@ -26,4 +26,4 @@ fi
 #curl -b "session=<secret>" https://adventofcode.com/$Y/day/$D/input
 
 #export AOCSession=<secret>
-python3 autotest.py $Y $D
+python3 autotest12.py $Y $D

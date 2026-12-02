@@ -1,0 +1,6 @@
+Day 1
+A few minor errors - not being familiar enough with python
+
+Day 2:
+(part 1) Trying some clever modulo without thinking it through clearly
+(part 2) leaving the old code where it was and not resetting tot to 0
