@@ -54,7 +54,7 @@ ods = list(dirs.values())
 ddirs = lmap(Pt,[(0,1),(1,1),(1,0),(1,-1),(0,-1),(-1,-1),(-1,0),(-1,1)])
 
 ##Input handling
-flns=[line.strip() for line in ftext.split("\n")]
+flns=[line.strip() for line in ftext.split("\n")[:-1]]
 f=flns
 
 fgroups = ftext.split("\n\n")
@@ -70,20 +70,20 @@ except Exception: pass
 tot=0
 d=defaultdict(int)
 
-s="roygbv"
-dd = {x:s.find(x) for x in s}
-tot=0
-for c in flns[0]:
-    dl = (dd[c]-(tot+1))%6+1
-    print(dl)
-    tot += dl
-ss=flns[0]
-tot=0
-for c in s:
-    tot+=6*(ss.count(c)-1)
-    tot+=5
-ss.count
-print(tot+1)
+s=set()
+for y,line in enumerate(flns):
+    ins = ints(line)
+    for x,c in enumerate(line):
+        d[x,y]=(c=="#")
+        if c=="#":
+            for o in s:
+                e=o-(x,y)
+                if e.left()+(x,y) in s and e.left()+o in s:
+                    tot+=1
+            s.add(Pt([x,y]))
+            
+
+print(tot)
 
 
 
