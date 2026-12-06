@@ -7,3 +7,6 @@ Day 2
 
 Day 3
 (part 2) unfamiliarity with the point class
+
+Day 5
+Not being careful enough with scoping while trying to be careful (wrong answer)
