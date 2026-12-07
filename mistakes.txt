@@ -10,3 +10,8 @@ Day 3
 
 Day 5
 Not being careful enough with scoping while trying to be careful (wrong answer)
+
+Day 6
+(part 2)
+division operator precedence
+putting a space in the submission (wrong answer)
