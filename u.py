@@ -1,5 +1,18 @@
 from collections import defaultdict
 
+def solvelin(eqns):
+    import sympy
+    es= [sympy.sympify(e) for e in eqns]
+    sympy
+    vs = list(set(y for x in es for y in x.free_symbols))
+    r = linsolve(xys[0],vs)
+    if len(r)!=1:
+        import sys
+        print("warning, not a single solution ("+str(len(r))+")",file=sys.stderr)
+    return {k:v for k,v in zip(vs,list(r)[0])}
+                
+    
+lve(xys[0],list(vars))
 # screen coords, north "up" is negative
 
 compass={"N" : -1j,
