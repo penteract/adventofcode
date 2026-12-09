@@ -116,7 +116,7 @@ def solvelin(eqns):
     es= [sympy.sympify(e) for e in eqns]
     sympy
     vs = list(set(y for x in es for y in x.free_symbols))
-    r = linsolve(xys[0],vs)
+    r = linsolve(eqns,vs)
     if len(r)!=1:
         import sys
         print("warning, not a single solution ("+str(len(r))+")",file=sys.stderr)
