@@ -15,3 +15,11 @@ Day 6
 (part 2)
 division operator precedence
 putting a space in the submission (wrong answer)
+
+Day 8
+off by 1 errors
+using not-very-descriptive variable names
+
+Day 9
+Depending on invariants then breaking them
+Depending critically on poorly documented invariants.
