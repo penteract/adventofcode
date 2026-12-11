@@ -23,3 +23,7 @@ using not-very-descriptive variable names
 Day 9
 Depending on invariants then breaking them
 Depending critically on poorly documented invariants.
+
+Day 10
+unfamiliarity with my previously written bfs+djikstra code
+doing a product over the set of moves, rather than the same thing everywhere

@@ -64,14 +64,21 @@ def ufdsget(x,st):
 
 def ufdsjoin(x,y,st):
     st[ufdsget(x,st)]=ufdsget(y,st)
-def prgrid(d):
+def prgridc(d):
+    """given a dictionary mapping gaussian integers to characters, draw it as a grid"""
     for y in range(int(min(x.imag for x in d)),  int(max(x.imag for x in d ))+1):
         print()
         for x in range(int(min(x.real for x in d)),int(max(x.real for x in d )+1)):
             print("#" if y*1j+x in d else " ",end="")
 
-from heapq import *
+def prgrid(d):
+    for y in range(int(min(x[1] for x in d)),  int(max(x[1] for x in d ))+1):
+        print()
+        for x in range(int(min(x[0] for x in d)),int(max(x[0] for x in d )+1)):
+            print(d[x,y] if (x,y) in d else " ",end="")
+    print("\n")
 
+from heapq import *
 def dj(start,pths,done=None):
     """
 Djikstra's algorithm. given an initial vertex and a function from nodes to lists of neighbours with distances,
